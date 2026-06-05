@@ -12,9 +12,20 @@ namespace CoockieClickerGame
 {
     public partial class Form1 : Form
     {
+        int counter = 0;
         public Form1()
         {
             InitializeComponent();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            counter = counter + 1;
+            button1.Text = counter.ToString() + " Cookies";
+            if(counter == 10)
+            {
+                MessageBox.Show("You have reached 10 cookies!");
+            }
         }
     }
 }
